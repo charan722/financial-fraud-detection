@@ -1,0 +1,14 @@
+# Data & Large Files
+data/*.csv
+*.log
+
+# Python Cache & Environment
+__pycache__/
+*.py[cod]
+.venv/
+env/
+.idea/
+.vscode/
+
+# Model Checkpoints
+# (chronological_xgboost_paysim.pkl is ~340KB, well under 100MB, so it's tracked)
